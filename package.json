@@ -1,0 +1,13 @@
+{
+  "name": "balance-force",
+  "version": "1.0.0",
+  "description": "Balance Force เว็บเกมภาษาไทยเรื่องสมดุลกลและแรงเสียดทาน",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/game.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
